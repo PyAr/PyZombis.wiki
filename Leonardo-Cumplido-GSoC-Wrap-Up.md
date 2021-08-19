@@ -4,19 +4,27 @@ Quickly, PyZombis is an attempt to make an interactive notebook regarding python
 
 ## Milestones
 I worked on three milestones:
+
 [1](https://github.com/LeoCumpli21/PyZombis/milestone/1)
+
 Originlly, it consisted of fixing lectures 1 to 14, and quizes 1 to 14 as well. I completed this milestone before the first evaluation period, but then I kept adding issues as they arose. During this period I learned GitHub basics, Playwright for web testing, and pytest for testing python code, correct python formatting following PEP8 rules, and open source best working practices.
+
 [2](https://github.com/LeoCumpli21/PyZombis/milestone/2)
+
 During my second milestone I worked with APIs principally. Also I made use of Brython as the python interpreter for some exercises. The thing that took me more time was adding `pytest-vcr` to mock the requests to APIs in the tests.
+
 [3](https://github.com/LeoCumpli21/PyZombis/milestone/3)
+
 This third milestone was about implementing new more complex exercises, as if they were challenges, to the course.
 
 ## Project
 Here you can consult all the issues I opened and solved.
+
 [GSoC 2021 PyZombis Project](https://github.com/LeoCumpli21/PyZombis/projects/1)
 
 ## Pull Requests
 I made 58 PRs. Here you can see all of them.
+
 [PRs](https://github.com/PyAr/PyZombis/pulls?q=created%3A%3C2021-08-23++is%3Apr+author%3ALeoCumpli21+)
 
 ### Left to do
