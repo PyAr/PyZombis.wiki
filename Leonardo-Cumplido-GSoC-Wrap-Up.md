@@ -32,6 +32,8 @@ Here are all the commits I made during GSoC
 
 [Commits](https://github.com/PyAr/PyZombis/commits?author=LeoCumpli21)
 
+[Commits retrieved with git log](https://github.com/LeoCumpli21/PyZombis/blob/MyStats/LeoCumplido_Stats_End_GSoC/Leonardo_Cumplido_commits.txt)
+
 My last commit for GSoC was made on August 16th 2021.
 
 [Last commit](https://github.com/PyAr/PyZombis/commit/d0b172322bb67499f5a233f07c050ba6f94689f2)
