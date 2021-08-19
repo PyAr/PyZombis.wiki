@@ -27,10 +27,22 @@ I made 58 PRs. Here you can see all of them.
 
 [PRs](https://github.com/PyAr/PyZombis/pulls?q=created%3A%3C2021-08-23++is%3Apr+author%3ALeoCumpli21+)
 
+## Commits
+Here are all the commits I made during GSoC
+
+[Commits](https://github.com/PyAr/PyZombis/commits?author=LeoCumpli21)
+
+My last commit for GSoC was made on August 16th 2021.
+
+[Last commit](https://github.com/PyAr/PyZombis/commit/d0b172322bb67499f5a233f07c050ba6f94689f2)
+
+![My Stats](https://github.com/LeoCumpli21/PyZombis/blob/MyStats/LeoCumplido_Stats_End_GSoC/MyStats2.PNG)
+
 ### Left to do
 The course may be ready for a beta, not massive launch. However, there's still work to do. For example:
 * Pygame lecture can be adapted using Brython. This idea is to be explored.
 * Data bases lecture also needs refactoring.
 
 Now that the coding period has ended, I can say I accomplished my goal. Regarding code, I was able to lean and apply new tools quickly, like Playwright and Brtyhon. Regarding the overall open source project, I learned how to work on GitHub, how to apply a good work flow  and how to approriately communicate with my working team.
+
 
