@@ -32,13 +32,13 @@ Here are all the commits I made during GSoC
 
 [Commits](https://github.com/PyAr/PyZombis/commits?author=LeoCumpli21)
 
-[Commits retrieved with git log](Stats\Leonardo_Cumplido_commits.txt)
+[Commits retrieved with git log](https://github.com/LeoCumpli21/PyZombis/blob/MyStats/LeoCumplido_Stats_End_GSoC/Leonardo_Cumplido_commits.txt)
 
 My last commit for GSoC was made on August 16th 2021.
 
 [Last commit](https://github.com/PyAr/PyZombis/commit/d0b172322bb67499f5a233f07c050ba6f94689f2)
 
-![My Stats](Stats\LeoCumpli21_Stats.PNG)
+![My Stats](https://github.com/LeoCumpli21/PyZombis/blob/MyStats/LeoCumplido_Stats_End_GSoC/MyStats2.PNG)
 
 ### Left to do
 The course may be ready for a beta, not massive launch. However, there's still work to do. For example:
