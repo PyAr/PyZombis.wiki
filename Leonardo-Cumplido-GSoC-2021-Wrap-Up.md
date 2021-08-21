@@ -1,4 +1,4 @@
-Hi, I'm Leo Cumplido, an 18 year old data science student at the time I'm writing this. My Google Summer of Code (GSoC) 2021 has nearly come to an end. Here's a wrap up of what I did this summer working with Python Argentina, under the umbrella of the Python Software Foundation, on a project called PyZombis.
+Hi, I'm Leo Cumplido, an 18 year old data science student at the time I'm writing this. My Google Summer of Code (GSoC) 2021 has nearly come to an end. Here's a wrap up of what I did this summer working with Python Argentina, under the umbrella of the Python Software Foundation (PSF), on a project called PyZombis.
 
 Quickly, PyZombis is an attempt to make an interactive notebook regarding python basics. The overall goal of this project is to make a quality, and free content, kind of MOOC for Spanish speakers. The platform where it is landed is Runestone. The topics covered go from python fundamentals, like basic data structures, flow control, and loops, to web scrapping, accessing APIs, web development, and more.
 
@@ -39,6 +39,11 @@ My last commit for GSoC was made on August 16th 2021.
 [Last commit](https://github.com/PyAr/PyZombis/commit/d0b172322bb67499f5a233f07c050ba6f94689f2)
 
 ![My Stats](https://github.com/LeoCumpli21/PyZombis/blob/MyStats/LeoCumplido_Stats_End_GSoC/MyStats2.PNG)
+
+## Blog
+The PSF asked us to submit a blog post weekly. Here you can see my blog.
+
+[Blog](https://blogs.python-gsoc.org/en/leocumpli21s-blog/)
 
 ### Left to do
 The course may be ready for a beta, not massive launch. However, there's still work to do. For example:
