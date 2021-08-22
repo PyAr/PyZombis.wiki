@@ -5,15 +5,19 @@ Quickly, PyZombis is an attempt to make an interactive notebook regarding python
 ## Milestones
 I worked on three milestones:
 
-[1](https://github.com/LeoCumpli21/PyZombis/milestone/1)
+[1 - Fix Lessons 1 to 14, "revisiones" lectures, and add quizzes](https://github.com/LeoCumpli21/PyZombis/milestone/1)
 
 Originlly, it consisted of fixing lectures 1 to 14, and quizes 1 to 14 as well. I completed this milestone before the first evaluation period, but then I kept adding issues as they arose. During this period I learned GitHub basics, Playwright for web testing, and pytest for testing python code, correct python formatting following PEP8 rules, and open source best working practices.
 
-[2](https://github.com/LeoCumpli21/PyZombis/milestone/2)
+[2 - Refactor Facebook API Lesson](https://github.com/LeoCumpli21/PyZombis/milestone/2)
 
 During my second milestone I worked with APIs principally. Also, I made use of Brython as the python interpreter for some exercises. The thing that took me more time was adding `pytest-vcr` to mock the requests to APIs in the tests.
 
-[3](https://github.com/LeoCumpli21/PyZombis/milestone/3)
+Here's a gif of the web test for a challenge of the course. It was the most advanced test because it includes mocking the API calls and handling the dialog boxes.
+
+![Test](https://github.com/LeoCumpli21/PyZombis/blob/MyStats/LeoCumplido_Stats_End_GSoC/Test.gif)
+
+[3 - Add more complex exercises](https://github.com/LeoCumpli21/PyZombis/milestone/3)
 
 This third milestone was about implementing new more complex exercises, as if they were challenges, to the course.
 
@@ -87,6 +91,8 @@ The PSF asked us to submit a blog post weekly. Here you can see my blog.
 ### Left to do
 The course may be ready for a beta, not massive launch. However, there's still work to do. For example:
 * Pygame lecture can be adapted using Brython. This idea is to be explored. Here's an example of a [game made in Brython](https://github.com/wkta/brython-pygame). 
+
+## Done
 
 Now that the coding period has ended, I can say I accomplished my goal. Regarding code, I was able to lean and apply new tools quickly, like Playwright and Brtyhon. Regarding the overall open source project, I learned how to work on GitHub, how to apply a good work flow  and how to approriately communicate with my working team.
 
