@@ -13,7 +13,7 @@ Originlly, it consisted of fixing lectures 1 to 14, and quizes 1 to 14 as well. 
 
 During my second milestone I worked with APIs principally. Also, I made use of Brython as the python interpreter for some exercises. The thing that took me more time was adding `pytest-vcr` to mock the requests to APIs in the tests.
 
-Here's a gif of the web test for a challenge of the course. It was the most advanced test because it includes mocking the API calls and handling the dialog boxes.
+Here's a gif of the web test for a challenge of the course. It was the most advanced test because to make it I had to mock the API calls, and to handle the dialog boxes that appear.
 
 ![Test](https://github.com/LeoCumpli21/PyZombis/blob/MyStats/LeoCumplido_Stats_End_GSoC/Test.gif)
 
