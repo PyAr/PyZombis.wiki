@@ -50,6 +50,42 @@ In the gif above you can see:
 * Some of the advance lectures still have code screenshots instead of interactive content. For instance, the lecture of databases: `TWP42: Bases de datos` that I was in charged of could not be concluded.
 I tried 3 alternatives to refactor this lecture ([1](https://github.com/PyAr/PyZombis/pull/171), [2](https://github.com/PyAr/PyZombis/pull/184) and [3](https://github.com/PyAr/PyZombis/pull/185)) but I ran out of time to fix it, however I left an issue with detail information of what was attempted to do. That way a future collaborator of PyZombis will be able to continue my work. Here is the [issue](https://github.com/PyAr/PyZombis/issues/193).
 
+These were the 3 alternatives:
+
+1. Using the activecode SQL languge from Runestone: https://github.com/PyAr/PyZombis/pull/185
+Some configuration to use this SQL tool from Runestone must be done, because when you try to access the file `surf.db`, a CORS error shows up in console and nothing is shown. There might be something related with the book not being served by Runestone because in this error it tries to access to the db from an URL in runestone site: `/runestone/books/published/PyZombis/_static/sql-wasm.wasm` asuming that the book is published.
+
+2. Using sql.js library from javascript: https://github.com/PyAr/PyZombis/pull/184
+This other option loads the database using the `.. raw:html` instruction from runestone.
+This is the best attempt since you need to find a way to access to the global javascript variable `db` from the brython activecode block. Enter this PR for more detail, but if you call db in browser console you can see the database.
+
+3. With indexedDB: https://github.com/PyAr/PyZombis/pull/171 
+This aproach works, but the syntax changes a lot from the original lecture where `sqlite3` was used.
+
+For example:
+```
+cursor.execute("select * from surfers  where age > 25")
+linhas = cursor.fetchall()
+for linha in linhas:
+    print("id :",linha['id'])
+    print("Nombre :",linha['name'])
+    print("Pais  :",linha['country'])
+    print("Media  :",linha['average'])
+    print("Estilo :",linha['board'])
+    print("Edad  :",linha['age'])
+    print()
+```
+had to change to:
+```
+if(getattr(v, "edad") >=25):
+    for key in ["nombre", "pais", "media", "estilo", "edad"]:
+        print(f"{key}: {getattr(v, key)}")
+  getattr(res, "continue")()
+```
+
+It is not a friendly syntax for new students that are learning this for the first time.
+
+
 ## General summary
 
 * Contrubution directly to PyZombis: [commit history](https://github.com/PyAr/PyZombis/commits?author=angelasofiaremolinagutierrez).
