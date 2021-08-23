@@ -44,7 +44,7 @@ My last commit for GSoC was made on August 16th 2021.
 
 ## Git Log
 
-To see the full commit report go to: [Commits retrieved with git log](https://github.com/LeoCumpli21/PyZombis/blob/MyStats/LeoCumplido_Stats_End_GSoC/Leonardo_Cumplido_commits.txt) or run: 
+To see the full commit report go to: [Commits retrieved with git log](https://github.com/PyAr/PyZombis/wiki/Leonardo-Cumplido-Commits) or run: 
 `git log --pretty=format:"| %h | %as | %<(50)%s | " --shortstat --author=cumplileo@gmail.com`
 
 | Commit   | Date       | Summary                                            | Stats                                              |
