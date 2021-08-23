@@ -92,7 +92,7 @@ The PSF asked us to submit a blog post weekly. Here you can see my blog.
 The course may be ready for a beta, not massive launch. However, there's still work to do. For example:
 * Pygame lecture can be adapted using Brython. This idea is to be explored. Here's an example of a [game made in Brython](https://github.com/wkta/brython-pygame). 
 
-## Done
+## 😄 
 
 Now that the coding period has ended, I can say I accomplished my goal. Regarding code, I was able to lean and apply new tools quickly, like Playwright and Brtyhon. Regarding the overall open source project, I learned how to work on GitHub, how to apply a good work flow  and how to approriately communicate with my working team.
 
