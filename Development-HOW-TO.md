@@ -7,7 +7,8 @@ https://docs.github.com/es/repositories/creating-and-managing-repositories/cloni
 
 ## Python interpreter
 
-For Windows, download the installer from the official page: https://www.python.org/downloads/release/python-3813/
+For Windows, download the installer from the official page: [www.python.org/downloads](https://www.python.org/downloads/release/python-3813/)
+
 For Ubuntu:
 ```
 sudo apt-get install python3.8 python3.8-venv
