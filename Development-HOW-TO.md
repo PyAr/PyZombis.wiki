@@ -5,9 +5,17 @@
 You need to create a GitHub account and fork the project: 
 https://docs.github.com/es/repositories/creating-and-managing-repositories/cloning-a-repository
 
-## Installation (dev environment)
+## Python interpreter
 
-Download the source code:
+For Windows, download the installer from the official page: https://www.python.org/downloads/release/python-3813/
+For Ubuntu:
+```
+sudo apt-get install python3.8 python3.8-venv
+```
+
+## Dev environment
+
+Download the source code (remember to use the URL for your fork):
 ```
 git clone https://github.com/PyAr/PyZombis.git
 cd PyZombis
