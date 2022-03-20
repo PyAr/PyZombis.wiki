@@ -122,3 +122,23 @@ playwright codegen http://localhost:8080/
 ![playwright](https://user-images.githubusercontent.com/55462040/159157883-16587fd6-2c36-46f1-a308-203ff8445ed7.gif)
 
 
+## Creating a Pull Request
+
+To submit your code, you need to 
+
+* Create a branch (for example `my_first_branch`, name it appropiatelly)
+* Commit your changes (with a message like "Fixes issue #..." with the ticket number)
+* Push (upload) the changes to the remote repository
+
+Recommended reading: https://docs.github.com/en/get-started/quickstart/contributing-to-projects
+
+Example
+```
+git checkout -b my_first_branch
+git commit -a -m "Fixes issue #101"
+git push --set-upstream origin my_first_branch
+```
+
+If you created a new file, please include it before committing with `git add mynewfile.py`
+
+Then, you can open a ticket for this branch in GitHub: https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request
