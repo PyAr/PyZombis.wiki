@@ -4,6 +4,11 @@
 
 You need to create a GitHub account and fork the project: 
 https://docs.github.com/es/repositories/creating-and-managing-repositories/cloning-a-repository
+<br>
+<br>
+![forking](https://user-images.githubusercontent.com/55462040/159157624-0224a9ca-c7c7-4d09-a825-3c147a1e4f4e.gif)
+
+
 
 ## Python interpreter
 
@@ -21,6 +26,10 @@ Download the source code (remember to use the URL for your fork):
 git clone https://github.com/PyAr/PyZombis.git
 cd PyZombis
 ```
+<br>
+
+![cloning](https://user-images.githubusercontent.com/55462040/159157657-d5fffecf-6e70-4e19-a1ac-a5260ac74c9d.gif)
+
 
 Create a virtual environment:
 ```
@@ -28,6 +37,8 @@ Create a virtual environment:
 virtualenv .venv
 # windows:
 python3 -m venv .venv
+        or
+python -m venv .venv
 ```
 
 Activate the virtual environment:
@@ -35,7 +46,7 @@ Activate the virtual environment:
 # linux:
 . .venv/bin/activate
 # windows:
-venv\bin\activate
+.venv\Scripts\activate
 ```
 
 Install the dependencies:
@@ -47,6 +58,11 @@ Finally, install End2End test framework (browsers):
 ```
 python -m playwright install
 ```
+<br>
+
+![installation](https://user-images.githubusercontent.com/55462040/159157930-8b5e0585-89ce-4833-bfaa-ba05d0842386.gif)
+
+
 Ubuntu needs some additional packages:
 ```
 sudo apt-get install libatk1.0-0 libatk-bridge2.0-0 libxkbcommon0 libgbm1 libpango-1.0-0 libatspi2.0-0
@@ -65,6 +81,12 @@ Then you can start a minimal webserver to browse the book at http://localhost:80
 ```
 runestone serve
 ```
+<br>
+
+![runestone_bs](https://user-images.githubusercontent.com/55462040/159157938-eaf4e698-b7d1-460d-a929-6ad70d9101d0.gif)
+
+
+
 
 ## Run the tests
 
@@ -74,6 +96,9 @@ You need to have running the webserver in background (see previous step)
 ```
 pytest
 ```
+<br>
+
+![pytest](https://user-images.githubusercontent.com/55462040/159157890-e3b2fcf8-ed5f-4cfd-bf81-ff6ce7fe2f52.gif)
 
 ### Write a new E2E test:
 
@@ -82,3 +107,8 @@ Run the test generator to record your actions: https://playwright.dev/python/doc
 ```
 playwright codegen http://localhost:8080/
 ```
+<br>
+
+![playwright](https://user-images.githubusercontent.com/55462040/159157883-16587fd6-2c36-46f1-a308-203ff8445ed7.gif)
+
+
