@@ -19,6 +19,16 @@ For Ubuntu:
 sudo apt-get install python3.8 python3.8-venv
 ```
 
+## Git
+
+To clone the source code repository, you will need to install Git.
+For windows, see instructions in https://github.com/git-guides/install-git
+
+For Ubuntu:
+```
+sudo apt-get install git
+```
+
 ## Dev environment
 
 Download the source code (remember to use the URL for your fork):
