@@ -43,6 +43,13 @@
 
 * Start with the web2py web development lectures
 
+
+## Work done summary
+* [All PRs (merged and open)](https://github.com/PyAr/PyZombis/pulls?q=author%3Ashivamshan+)
+* [All commits into branch main](https://github.com/PyAr/PyZombis/commits/main)
+* [Pygame Interactive](http://pyar.github.io/PyZombis/222/index.html)
+* [SQL Interactive](http://pyar.github.io/PyZombis/223/index.html)
+
 ## Commit Log table for main branch
 
 | Commit   | Date       | Summary                                            | Stats                                              |
