@@ -38,8 +38,8 @@ I proposed Three major milestones
 |Google Intermediate Exercise|https://github.com/PyAr/PyZombis/issues/248|Solved & Closed|
 
 
-|commit|date|title|insersion|
-|------|----|-----|---------|
+|Commit|Date|Summary|Stats|
+|------|----|-------|-----|
 | b10c4a8d | 2023-08-19 | fix indentation error                              | 1 file changed, 3 insertions(+) |
 | 2b2606e0 | 2023-08-19 | mention liscences and attributions                 | 2 files changed, 20 insertions(+)
 | 2053a513 | 2023-08-19 | format the tests                                   |  22 files changed, 255 insertions(+), 133 deletions(-)
