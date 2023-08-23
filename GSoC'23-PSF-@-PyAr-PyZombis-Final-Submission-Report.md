@@ -39,7 +39,7 @@ You can find the project link [here](https://github.com/users/sujith-rek/project
 |Save progress feature|https://github.com/PyAr/PyZombis/issues/251|Solved & Closed|
 |Google Intermediate Exercise|https://github.com/PyAr/PyZombis/issues/248|Solved & Closed|
 
-## Commit Log
+## Commit Log for PyZombis
 
 |Commit|Date|Summary|Stats|
 |------|----|-------|-----|
@@ -116,3 +116,26 @@ You can find the project link [here](https://github.com/users/sujith-rek/project
 | 12d9ccf6 | 2023-05-16 | fix: test_TWP42.py                                 |  1 file changed, 1 insertion(+), 1 deletion(-)
 | 7b22a0e2 | 2023-05-16 | Duplicate ID fixes                                 |  26 files changed, 148 insertions(+), 150 deletions(-)
 | 993d94f5 | 2023-05-14 | Saving progess using local storage                 |  1 file changed, 1 insertion(+), 1 deletion(-)
+
+
+## Commit Log for Runestone Components
+
+|Commit|Date|Summary|Stats|
+|------|----|-------|-----|
+| 547a8f9b | 2023-06-17 | fix: small fix                                     |  4 files changed, 8 insertions(+), 6 deletions(-)
+| 990de66a | 2023-06-14 | feat: custom output size build                     |  3 files changed, 13 insertions(+), 5 deletions(-)
+| f189a5e8 | 2023-06-14 | feat: custom output size for brython element       |  4 files changed, 18 insertions(+), 3 deletions(-)
+| b90d3510 | 2023-05-15 | reset button for ac                                |  4 files changed, 40 insertions(+), 4 deletions(-)
+| b7efcc82 | 2023-05-13 | storage and restore of code                        |  4 files changed, 4 insertions(+), 16 deletions(-)
+| 13f59dff | 2023-05-13 | ac_code fixes                                      |  4 files changed, 8 insertions(+), 8 deletions(-)
+| 1fac06ab | 2023-05-13 | testing out                                        |  4 files changed, 14 insertions(+), 4 deletions(-)
+| 22c3378b | 2023-04-25 | editor changes and ls                              |  4 files changed, 14 insertions(+), 14 deletions(-)
+| db735884 | 2023-04-25 | editor changes and ls                              |  4 files changed, 26 insertions(+), 26 deletions(-)
+| 3ac5dbe8 | 2023-04-25 | code area fixes                                    |  4 files changed, 16 insertions(+), 16 deletions(-)
+| 5d52b746 | 2023-04-25 | editor changes                                     |  4 files changed, 22 insertions(+), 12 deletions(-)
+| d9a4fec3 | 2023-04-25 | local storage div change                           |  3 files changed, 7 insertions(+), 7 deletions(-)
+| 3eea642f | 2023-04-25 | local storage                                      |  1 file changed, 3 insertions(+), 3 deletions(-)
+| daefbdbf | 2023-04-23 | local storage                                      |  4 files changed, 22 insertions(+), 10 deletions(-)
+| 538e09a9 | 2023-04-23 | New dist pack                                      |  58 files changed, 17874 insertions(+), 249309 deletions(-)
+| d3d5bee0 | 2023-04-13 | nothing                                            |  1 file changed, 2 insertions(+), 1 deletion(-)
+| 521e40f7 | 2023-04-13 | active code                                        |  1 file changed, 2 insertions(+)
