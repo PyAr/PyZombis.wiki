@@ -25,7 +25,7 @@ You can find the project link [here](https://github.com/users/sujith-rek/project
 |Extending Test Coverage|https://github.com/PyAr/PyZombis/pull/287|Merged|
 |ActiveCode Save progress feature|https://github.com/PyAr/RunestoneComponents/pull/1|Merged|
 |Gradable PyGame Challenge|https://github.com/PyAr/PyZombis/pull/285|Merged|
-|Custom PyGame Output Div Size|https://github.com/PyAr/RunestoneComponents/pull/2|Open|
+|Custom PyGame Output Div Size|https://github.com/PyAr/RunestoneComponents/pull/2|Merged|
 |PyScript IDE Component|https://github.com/PyAr/PyZombis/pull/290|Open|
 
 
