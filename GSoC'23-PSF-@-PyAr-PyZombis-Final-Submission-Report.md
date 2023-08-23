@@ -29,7 +29,7 @@ You can find the project link [here](https://github.com/users/sujith-rek/project
 |PyScript IDE Component|https://github.com/PyAr/PyZombis/pull/290|Open|
 
 
-## Issue tickets I raised and Issues I Solved/Completed
+## Issue tickets raised/ solved/ completed
 
 |Issue|Link|Status|
 |-----|----|------|
