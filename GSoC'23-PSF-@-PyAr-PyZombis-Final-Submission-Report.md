@@ -2,13 +2,15 @@
 I proposed Three major milestones
 
 1. Add a feature to `activecode` component to store progress
-    - I Made this feature possible by using the browser's local storage and was successfully done
+    - I Made this feature possible by using the browser's local storage and it was successfully done
 2. Working with PyGame
-    - Make a pygame exercise that can be graded and assessed for a challenge
+    - Do a pygame exercise that can be graded and assessed for a challenge
     - Add Lectures and activities to teach `keyboard events` and `mouse events`
 3. Using PyScript
     - Creating a Python IDE using Pyscript that can run on the project
     - Add some exercises and activities with this IDE
+
+You can find the project link [here](https://github.com/users/sujith-rek/projects/1/views/1)
 
 # What is done?
 ## PRs I made
@@ -37,6 +39,7 @@ I proposed Three major milestones
 |Save progress feature|https://github.com/PyAr/PyZombis/issues/251|Solved & Closed|
 |Google Intermediate Exercise|https://github.com/PyAr/PyZombis/issues/248|Solved & Closed|
 
+## Commit Log
 
 |Commit|Date|Summary|Stats|
 |------|----|-------|-----|
