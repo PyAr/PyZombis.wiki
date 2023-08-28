@@ -10,9 +10,24 @@ I proposed Three major milestones
     - Creating a Python IDE using Pyscript that can run on the project
     - Add some exercises and activities with this IDE
 
-You can find the project link [here](https://github.com/users/sujith-rek/projects/1/views/1)
+You can find the project link [here](https://github.com/users/sujith-rek/projects/1/views/1) and
+My GSOC journey as a blog [here](https://blogs.python-gsoc.org/en/sujiths-blog/)
 
 # What is done?
+I completed 90% of what I mentioned in the proposal
+- Progress save feature
+- Add more event activities
+- Create a gradable pygame activity
+- Develop a pyscript IDE component
+
+Apart from the proposal, I contributed to the following
+- Increasing E2E test coverage
+- Adding Google Exercises to the project
+- Custom div size for pygame activities 
+
+ 
+
+
 ## PRs I made
 
 |PR Name|PR Link|PR Status|
