@@ -49,8 +49,8 @@ Apart from the proposal, I contributed to the following
 |Mordernized Exceptions [TWP54]|https://github.com/PyAr/PyZombis/pull/323|Merged|
 |Modernizes MVC|https://github.com/PyAr/PyZombis/pull/322|Merged|
 |Fixes Issue #215|https://github.com/PyAr/PyZombis/pull/316|Closed|
-|Overline fix in Web Dev lecture [TWP65]|https://github.com/PyAr/PyZombis/pull/314|Open|
-|Added missing Reto_02_en challenge|https://github.com/PyAr/PyZombis/pull/309|Open|
+|Overline fix in Web Dev lecture [TWP65]|https://github.com/PyAr/PyZombis/pull/314|Merged|
+|Added missing Reto_02_en challenge|https://github.com/PyAr/PyZombis/pull/309|Merged|
 |Fix: Navbar Components|https://github.com/PyAr/PyZombis/pull/308|Merged|
 
 
@@ -80,6 +80,9 @@ Apart from the proposal, I contributed to the following
 
 |Commit|Date|Summary|Stats|
 |------|----|-------|-----|
+| 5218f43 | 2024-03-15 | Fix: Error Messages                                 |  1 files changed, 1 deletions(-)
+| 890d405 | 2024-03-15 | Fix: Error Messages                                 |  2 files changed, 5 insertions(+), 4 deletions(-)
+| bf237f0 | 2024-03-15 | Merge branch 'main' into reto_02_en                 | 62 files changed, 1108 insertions(+), 335 deletions(-)
 | e111255 | 2024-03-13 | Merge branch 'PyAr:main' into mvc_e2e               |  58 files changed, 891 insertions(+), 333 deletions(-)
 | 0b58c0e | 2024-03-10 | Added E2E Test for Exceptions lecture(TWP54)        |  1 files changed, 74 insertions(+)
 | aefcd45 | 2024-03-10 | Added E2E Test for TWP52                            |  1 files changed, 213 insertions(+)
@@ -87,7 +90,9 @@ Apart from the proposal, I contributed to the following
 | 64f9da8 | 2024-03-08 | Merge branch 'PyAr:main' into main                  |  3 file changed, 4 insertions(+), 3 deletions(-)
 | c510f99 | 2024-03-08 | Modernize MVC                                       |  2 files changed, 236 insertions(+), 159 deletions(-)
 | 1b682a5 | 2024-03-07 | Added .venv to .gitignore                           |  1 files changed, 1 insertions(+)
+| 5de3ed3 | 2024-03-06 | Overline Fix in toctree_en                          |  1 file changed, 2 insertions(+), 2 deletions(-)
 | 610ba0f | 2024-03-03 | layout as original repo                             |  1 file changed, 24 insertions(+), 25 deletions(-)
+| 85e2698 | 2024-03-03 | Added Reto02_en & E2E tests for same                |  4 file changed, 401 insertions(+), 26 deletions(-)
 | 0d24395 | 2024-03-03 | Fix: Navbar Components                              |  1 files changed, 25 insertions(+), 24 deletions(-)
 
 ## Commit Log for Runestone Components
