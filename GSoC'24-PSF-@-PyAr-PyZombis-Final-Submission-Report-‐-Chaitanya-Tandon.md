@@ -33,6 +33,7 @@ Apart from the proposal, I contributed to the following
 
 |PR Name|PR Link|PR Status|
 |-------|-------|---------|
+|Complete PyZombis SCORM Package Test|https://github.com/PyAr/PyZombis/pull/372|Open|
 |Scorm Package|https://github.com/PyAr/PyZombis/pull/370|Open|
 |Adding SCORM|https://github.com/PyAr/PyZombis/pull/367|Open|
 |Testing PyScript|https://github.com/PyAr/PyZombis/pull/366|Open|
