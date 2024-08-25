@@ -1,5 +1,5 @@
 # GSoC Project Wrap-up
-## During my GSoC project, I focused on three major milestones: generating new content, adding a new editor for Matplotlib, and developing a new editor for LTK that supports running LTK libraries.
+## During my GSoC project, I focused on three major milestones: generating new content, adding a new editor for Matplotlib, and developing a new editor for LTK that supports running LTK library.
 
 1. Generating New Content: I successfully created and integrated new educational content, enhancing the overall learning experience for users.
 2. Adding a New Editor for NumPy, Pandas, Matplotlib, and SciPy: I implemented a new editor specifically designed for NumPy, Pandas, Matplotlib, and SciPy, allowing users to perform advanced data analysis and visualization seamlessly within the platform.
